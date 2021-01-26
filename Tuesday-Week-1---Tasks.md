@@ -7,6 +7,9 @@ Division of tasks:
 
 Lessons Learned:
 
+* Setting up Heroku: https://devcenter.heroku.com/articles/getting-started-with-rails6
+
+
 
 Things to improve:
 
