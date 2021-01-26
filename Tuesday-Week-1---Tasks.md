@@ -12,8 +12,8 @@ Lessons Learned:
 * Setting up Travis account: https://travis-ci.com/
 
 
-
 Things to improve:
 
+* Get better with rails
 
 Over-runs:
