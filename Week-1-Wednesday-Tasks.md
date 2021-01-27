@@ -1,4 +1,4 @@
-Sprint objective - Have a CI/CD app for client to sign up/in to.
+Sprint objective - Sign_in sign out and connect posts to users
 
 Division of tasks:
 
