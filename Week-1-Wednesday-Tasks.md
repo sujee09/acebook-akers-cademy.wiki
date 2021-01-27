@@ -17,8 +17,7 @@ Things to improve:
 
 Over-runs:
 
-* Feel like we're still on track for this sprint. Tomorrow we need to update tests for redirects, and merge two pull requests before movning onto sign_in/sign_out, and removing ids from urls (to_prarms).
+* Feel like we're still on track for this sprint. Tomorrow we need to update tests for redirects, and merge two pull requests before moving onto sign_in/sign_out, and removing ids from urls (to_prarms).
 
-* Merging 
 
 
