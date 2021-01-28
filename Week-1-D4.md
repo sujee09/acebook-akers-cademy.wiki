@@ -11,4 +11,8 @@ Lessons Learned:
 * the to_params method can override the url parameters to replace id out of url
 * sometimes it is better to override the default restful routes
 
+
+
 Over-runs:
+* edit userflow for signup flow
+*fix our css issues as they are not being picked up by heroku
