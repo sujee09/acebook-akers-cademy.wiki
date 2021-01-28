@@ -7,4 +7,6 @@ AJ, Will: fix heroku bug, remove userid from web urls
 
 Lessons Learned:
 
+* clear the heroku database when updating database (heroku pg:reset DATABASE_URL), then migrate (heroku run rake db:migrate)
+
 Over-runs:
