@@ -2,7 +2,8 @@ Sprint objective - Learnings around and setting up React
 
 Division of tasks:
 
-Cathal, Chris: Exploring how to convert existing rails app into a backend API  Sujee, AJ, Will: Setting up react and learning the process around it. 
+Cathal, Chris: Exploring how to convert existing rails app into a backend API 
+Sujee, AJ, Will: Setting up react and learning the process around it. 
 
 Lessons Learned:
 
